@@ -29,14 +29,16 @@ I enjoy analyzing applications, finding edge cases, and improving user experienc
 Postman | Selenium WebDriver (basic) | Jira | Git | Python (basic)
 
 ---
+### 📂 Featured Projects  
 
-### 📂 Featured Project  
 🔹 **Urban Routes – QA Testing Project**  
-- Manual and API testing  
-- Test case design and bug reporting  
-- Identified critical API bug  
+👉 [View Repository](https://github.com/Ivan60524/qa-project-Urban-Routes-es)
 
-👉 [🔗 View Repository](https://github.com/Ivan60524/qa-project-Urban-Routes-es)
+🔹 **API Testing Practice (Postman)**  
+👉 [View Repository](https://github.com/Ivan60524/postman-api-testing-practice)
+
+🔹 **Automation Tests (Selenium + Pytest)**  
+👉 [View Repository](https://github.com/Ivan60524/api_stand_tests)
 
 
 
