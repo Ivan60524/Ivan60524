@@ -34,9 +34,11 @@ Postman | Selenium WebDriver (basic) | Jira | Git | Python (basic)
 🔹 **Urban Routes – QA Testing Project**  
 - Manual and API testing  
 - Test case design and bug reporting  
-- Identified critical API bug (missing required fields validation)  
+- Identified critical API bug  
 
-👉 *(Check my repositories for more details)*
+👉 [🔗 View Repository](https://github.com/Ivan60524/qa-project-Urban-Routes-es)
+
+
 
 ---
 
