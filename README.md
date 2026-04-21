@@ -51,5 +51,5 @@ Postman | Selenium WebDriver (basic) | Jira | Git | Python (basic)
 
 - ## 📫 Contact Me
 
-- 💼 LinkedIn: [Ivan Suarez](www.linkedin.com/in/ivan-suarez-qa)
+- 💼 LinkedIn: www.linkedin.com/in/ivan-suarez-qa
 - 📧 Email: ivansuarezalva@gmail.com
