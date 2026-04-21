@@ -47,4 +47,9 @@ Postman | Selenium WebDriver (basic) | Jira | Git | Python (basic)
 ### 🚀 Looking For  
 - 💼 Entry-level QA Engineer opportunities  
 - 🤝 Collaboration on testing projects  
-- 📖 Growing in test automation and QA best practices  
+- 📖 Growing in test automation and QA best practices
+
+- ## 📫 Contact Me
+
+- 💼 LinkedIn: [Ivan Suarez](www.linkedin.com/in/ivan-suarez-qa)
+- 📧 Email: ivansuarezalva@gmail.com
